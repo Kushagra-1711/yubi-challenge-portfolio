@@ -5,15 +5,16 @@
 
 Submission Header: 
 
-Problem 5 - Autonomous Portfolio Management System
+## Problem 5 - Autonomous Portfolio Management System
 
-Candidate Name: Kushagra Dwivedi 
+## Candidate Name: Kushagra Dwivedi 
 
-Institution & Roll Identifier: Vellore Institute of Technology (VIT) | 23BCE0733
+## Institution & Roll Identifier: Vellore Institute of Technology (VIT) | 23BCE0733
 
-GitHub Repository Link: https://github.com/Kushagra-1711/yubi-challenge-portfolio
+## GitHub Repository Link: https://github.com/Kushagra-1711/yubi-challenge-portfolio
 
-Target Commit Hash: 
+## Target Commit Hash: ac7bf37b4d32c6b83e50359aeb5b5eb13063480b
+
 ## 1. Problem Definition
 Managing 50 heterogeneous client portfolios autonomously over two years (504 trading days) requires balancing regime-aware asset allocation against hard fiduciary boundaries. Standard heuristic or LLM-driven agents risk silent policy violations, floating-point drift, duplicate fills, or unverified state mutations. The core engineering challenge is guaranteeing zero compliance breaches and exact value conservation across 25,200 account-days under both normal regimes and adversarial shocks.
 
