@@ -13,7 +13,7 @@ Submission Header:
 
 ## GitHub Repository Link: https://github.com/Kushagra-1711/yubi-challenge-portfolio
 
-## Target Commit Hash: ac7bf37b4d32c6b83e50359aeb5b5eb13063480b
+## Target Commit Hash: 7f2ca3075f2ae64bbef46d26e5c10ca5d298993d
 
 ## 1. Problem Definition
 Managing 50 heterogeneous client portfolios autonomously over two years (504 trading days) requires balancing regime-aware asset allocation against hard fiduciary boundaries. Standard heuristic or LLM-driven agents risk silent policy violations, floating-point drift, duplicate fills, or unverified state mutations. The core engineering challenge is guaranteeing zero compliance breaches and exact value conservation across 25,200 account-days under both normal regimes and adversarial shocks.
